@@ -21,17 +21,17 @@ export function ContactPage() {
           title={contactContent.hero.headline}
           subtitle={contactContent.hero.subheadline}
           description={contactContent.intro.body}
-          aside={
-            <div className="rounded-3xl overflow-hidden border border-[var(--color-border)] bg-white p-3 shadow-[var(--shadow-card)]">
-              <img
-                src={contactContent.intro.image}
-                alt={contactContent.intro.imageAlt}
-                width="520"
-                height="420"
-                className="w-full aspect-[4/3] object-cover rounded-2xl"
-              />
-            </div>
-          }
+          // aside={
+          //   <div className="rounded-3xl overflow-hidden border border-[var(--color-border)] bg-white p-3 shadow-[var(--shadow-card)]">
+          //     <img
+          //       src={contactContent.intro.image}
+          //       alt={contactContent.intro.imageAlt}
+          //       width="520"
+          //       height="420"
+          //       className="w-full aspect-[4/3] object-cover rounded-2xl"
+          //     />
+          //   </div>
+          // }
         />
 
         {/* Quick-Connect 3-Card Strip */}

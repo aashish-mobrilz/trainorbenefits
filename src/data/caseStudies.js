@@ -19,8 +19,8 @@ export const caseStudies = [
     sector: 'Healthcare & Clinics',
     title: 'Carrier-Agnostic Plan Design & Renewal Strategy',
     clientDescriptor: 'Florida Healthcare Employer • Confidential Profile',
-    image: '/assets/photography/team-strategy.jpg',
-    imageAlt: 'Leadership team reviewing employee benefits plan strategy',
+    image: '/assets/photography/collaborative-office-chart-discussion.png',
+    imageAlt: 'Leadership team in a collaborative office chart discussion on benefits strategy',
     challengeSummary:
       'Rising renewal pressure, fragmented plan options, and limited visibility into underlying cost drivers.',
     approachSummary:
@@ -45,8 +45,8 @@ export const caseStudies = [
     sector: 'Hospitality & Multi-Location',
     title: 'Compliance Readiness & Employee Benefits Education',
     clientDescriptor: 'Multi-Location Florida Employer • Confidential Profile',
-    image: '/assets/photography/business-handshake.jpg',
-    imageAlt: 'Advisor and employer partnership handshake in office',
+    image: '/assets/photography/confident-presentation-in-a-modern-office.png',
+    imageAlt: 'Confident benefits education presentation in a modern office',
     challengeSummary:
       'Multi-location HR team managing complex compliance notices alongside low employee benefit understanding.',
     approachSummary:
@@ -71,8 +71,8 @@ export const caseStudies = [
     sector: 'Construction & Skilled Trades',
     title: 'Data-Driven Cost Control Without Cutting Benefits',
     clientDescriptor: 'Florida Skilled Trades Employer • Confidential Profile',
-    image: '/assets/illustrations/benefits-guru-analytics.png',
-    imageAlt: 'Illustrated Benefits Guru reviewing plan analytics',
+    image: '/assets/photography/collaborative-meeting-over-analytics-charts.png',
+    imageAlt: 'Collaborative meeting reviewing pharmacy and claims analytics charts',
     challengeSummary:
       'Employer seeking practical alternatives to cutting coverage or increasing deductibles during renewal.',
     approachSummary:

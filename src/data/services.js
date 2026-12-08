@@ -24,8 +24,8 @@ export const serviceCategories = [
       'Alternative funding analysis',
     ],
     icon: 'Layers',
-    image: '/assets/illustrations/benefits-guru-strategy.png',
-    imageAlt: 'Illustrated Benefits Guru reviewing benefits strategy',
+    image: '/assets/photography/collaborative-office-planning-meeting.png',
+    imageAlt: 'Team collaborating in an office planning meeting on benefits strategy',
   },
   {
     id: 'compliance-risk-support',
@@ -41,8 +41,8 @@ export const serviceCategories = [
       'Audit-ready processes',
     ],
     icon: 'ShieldCheck',
-    image: '/assets/illustrations/policy-process-books.png',
-    imageAlt: 'Illustrated policy and compliance reference books',
+    image: '/assets/photography/thoughtful-planning-at-a-sunlit-desk.png',
+    imageAlt: 'Thoughtful compliance and risk planning at a sunlit desk',
   },
   {
     id: 'enrollment-employee-education',
@@ -58,8 +58,8 @@ export const serviceCategories = [
       'One-on-one assistance',
     ],
     icon: 'Users',
-    image: '/assets/illustrations/benefits-guru-laptop.png',
-    imageAlt: 'Illustrated Benefits Guru supporting digital enrollment and education',
+    image: '/assets/photography/confident-presentation-in-a-modern-office.png',
+    imageAlt: 'Confident benefits presentation in a modern office',
   },
   {
     id: 'cost-control-analytics',
@@ -75,8 +75,8 @@ export const serviceCategories = [
       'Dependent eligibility audits',
     ],
     icon: 'BarChart3',
-    image: '/assets/illustrations/benefits-guru-analytics.png',
-    imageAlt: 'Illustrated Benefits Guru analyzing benefits cost data',
+    image: '/assets/photography/collaborative-meeting-over-analytics-charts.png',
+    imageAlt: 'Collaborative meeting over employee benefits analytics charts',
   },
   {
     id: 'ongoing-support-advocacy',
@@ -91,7 +91,7 @@ export const serviceCategories = [
       'Vendor coordination',
     ],
     icon: 'HeartHandshake',
-    image: '/assets/photography/business-handshake.jpg',
-    imageAlt: 'Ongoing employer partnership and advocacy handshake',
+    image: '/assets/photography/warm-team-collaboration-by-the-water.png',
+    imageAlt: 'Warm team collaboration by the water representing ongoing partnership and advocacy',
   },
 ];

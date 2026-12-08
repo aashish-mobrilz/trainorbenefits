@@ -69,7 +69,7 @@ export function ServicesPage() {
                         loading="lazy"
                         width="480"
                         height="360"
-                        className="w-full aspect-[4/3] object-cover rounded"
+                        className="w-full aspect-[4/3] object-contain rounded"
                       />
                     </div>
                   </div>
@@ -162,7 +162,7 @@ export function ServicesPage() {
                         loading="lazy"
                         width="640"
                         height="480"
-                        className="w-full aspect-[4/3] object-cover"
+                        className="w-full aspect-[4/3] object-contain"
                       />
                     </div>
                   </div>

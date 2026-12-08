@@ -31,7 +31,15 @@ export function HomePage() {
       <>
         {/* 1. COMPACT SPLIT HERO */}
         <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-primary-soft)] via-white to-[var(--color-surface-alt)] border-b border-[var(--color-border)] py-12 md:py-16 lg:py-20">
-          <Container>
+          {homeContent.hero.bgImage && (
+            <img
+              src={homeContent.hero.bgImage}
+              alt=""
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-[0.1]"
+            />
+          )}
+          <Container className="relative z-10">
             <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-6">
                 <span className="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-[var(--color-primary)] text-white mb-5">
@@ -320,7 +328,15 @@ export function HomePage() {
     <>
       {/* 1. DEEP EVERGREEN EDITORIAL HERO */}
       <section className="relative overflow-hidden bg-[var(--color-primary-strong)] text-white border-b border-[var(--color-border-strong)] py-14 md:py-20 lg:py-24">
-        <Container>
+        {homeContent.hero.bgImage && (
+          <img
+            src={homeContent.hero.bgImage}
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-15"
+          />
+        )}
+        <Container className="relative z-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-gold)] mb-4">
